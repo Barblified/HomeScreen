@@ -1,2 +1,72 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HomeScreen Site QA</title><link rel="stylesheet" href="../report.css"></head><body><main><header class="masthead"><p class="kicker">Scheduled task output</p><h1>HomeScreen Site QA</h1><p class="meta">Awaiting first website publication</p></header><section class="card"><h2>Publication status</h2><p>The first website edition will appear after the next scheduled audit.</p></section></main></body></html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HomeScreen Site QA — 1 December 2026</title>
+  <link rel="stylesheet" href="../report.css">
+</head>
+<body>
+  <a class="skip" href="#report">Skip to report</a>
+  <main id="report">
+    <header class="masthead">
+      <p class="kicker">Daily site quality assurance</p>
+      <h1>HomeScreen Site QA</h1>
+      <p class="meta"><strong>Generated:</strong> Tuesday 1 December 2026, 01:07:35 GMT<br><strong>Result:</strong> PARTIAL — desktop code and visual checks completed; narrow/mobile visual validation was not completed.</p>
+    </header>
+
+    <section class="card" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Run summary</h2>
+      <p>The current <a href="https://github.com/Barblified/HomeScreen/tree/26d4aa89e9ec9130cdc54d3bb4f33dd284153061">main-branch source at the audited revision</a> and all four public entry pages were checked. Desktop rendering retained the intended black and near-black surfaces, near-white text and neon accents. No light-on-light text, unexpected white cards, clipped content, horizontal page overflow, broken local asset, or site-origin console error was found in the inspected views.</p>
+      <p class="notice"><strong>Scope note:</strong> The desktop visual pass is complete. Narrow/mobile visual validation was not completed, so this edition does not claim a full visual all-clear.</p>
+    </section>
+
+    <section class="card" aria-labelledby="status-heading">
+      <h2 id="status-heading">Four-page status</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Page</th><th scope="col">Code</th><th scope="col">Desktop visual</th><th scope="col">Narrow/mobile visual</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://barblified.github.io/HomeScreen/">Home</a></th><td><span class="status">PASS</span></td><td><span class="status">PASS</span></td><td><span class="status watch">NOT PERFORMED</span></td></tr>
+            <tr><th scope="row"><a href="https://barblified.github.io/HomeScreen/health/">Health</a></th><td><span class="status">PASS</span></td><td><span class="status">PASS</span></td><td><span class="status watch">NOT PERFORMED</span></td></tr>
+            <tr><th scope="row"><a href="https://barblified.github.io/HomeScreen/learn/">Learn</a></th><td><span class="status">PASS</span></td><td><span class="status">PASS</span></td><td><span class="status watch">NOT PERFORMED</span></td></tr>
+            <tr><th scope="row"><a href="https://barblified.github.io/HomeScreen/briefings/">Briefings</a></th><td><span class="status watch">PARTIAL</span></td><td><span class="status">PASS</span></td><td><span class="status watch">NOT PERFORMED</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="checks-heading">
+      <h2 id="checks-heading">Checks completed</h2>
+      <ul>
+        <li>Read the complete repository tree and all 36 in-scope HTML, CSS, JavaScript and JSON files.</li>
+        <li>Validated 70 literal local dependencies after resolving the deployed <code>/HomeScreen/</code> base path; all resolved to repository files.</li>
+        <li>Checked HTML structure and duplicate identifiers, parsed every JSON file, ran JavaScript syntax checks and checked CSS brace balance.</li>
+        <li>Opened and inspected the Home, Health, Learn and Briefings pages, including embedded content, cards, charts, controls, navigation and full-page lower sections.</li>
+        <li>Opened each linked briefing report, including the newly added Comedy Radar, HomeScreen Site QA and PA Review publication entries.</li>
+        <li>Checked browser warnings and errors. The inspected site produced no site-origin console warning or error.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="findings-heading">
+      <h2 id="findings-heading">Findings</h2>
+      <h3>Medium — FPL report document structure</h3>
+      <p>The continuing generated <a href="https://barblified.github.io/HomeScreen/briefings/reports/fpl-decision-lab.html">FPL Decision Lab report</a> contains seven source addresses as plain text rather than clickable links and has no section headings below its single page heading. This reduces keyboard and screen-reader usability. It was not changed because the page is publisher-generated; the durable repair belongs in its generating template.</p>
+      <h3>No new confirmed visual defect</h3>
+      <p>All inspected desktop views were coherent with the dark/neon design contract. Briefing routes resolved to the expected reports, and the current light archive cards inside Commonplace retained readable dark text and controls.</p>
+    </section>
+
+    <section class="card" aria-labelledby="changes-heading">
+      <h2 id="changes-heading">Changes and verification</h2>
+      <p><strong>Product fixes:</strong> none. No newly confirmed defect met the criteria for a safe, minimal in-place repair.</p>
+      <p><strong>Publication:</strong> this standalone public-safe QA edition replaces the previous placeholder. Its repository commit is recorded by the hosting repository; live deployment verification follows publication and may lag the commit.</p>
+    </section>
+
+    <footer>
+      <p>Public-safe edition. Repository and rendered-page checks reflect the stated generated time; generated briefing contents remain owned by their respective publishers.</p>
+    </footer>
+  </main>
+</body>
+</html>
