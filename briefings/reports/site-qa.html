@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HomeScreen Site QA — 1 December 2026</title>
+  <title>HomeScreen Site QA — 2 December 2026</title>
   <link rel="stylesheet" href="../report.css">
 </head>
 <body>
@@ -12,12 +12,13 @@
     <header class="masthead">
       <p class="kicker">Daily site quality assurance</p>
       <h1>HomeScreen Site QA</h1>
-      <p class="meta"><strong>Generated:</strong> Tuesday 1 December 2026, 01:07:35 GMT<br><strong>Result:</strong> PARTIAL — desktop code and visual checks completed; narrow/mobile visual validation was not completed.</p>
+      <p class="meta"><strong>Generated:</strong> Wednesday 2 December 2026, 01:01:11 GMT<br><strong>Result:</strong> PARTIAL — code and desktop visual checks completed; narrow/mobile visual validation was not completed.</p>
     </header>
 
     <section class="card" aria-labelledby="summary-heading">
       <h2 id="summary-heading">Run summary</h2>
-      <p>The current <a href="https://github.com/Barblified/HomeScreen/tree/26d4aa89e9ec9130cdc54d3bb4f33dd284153061">main-branch source at the audited revision</a> and all four public entry pages were checked. Desktop rendering retained the intended black and near-black surfaces, near-white text and neon accents. No light-on-light text, unexpected white cards, clipped content, horizontal page overflow, broken local asset, or site-origin console error was found in the inspected views.</p>
+      <p>The current <a href="https://github.com/Barblified/HomeScreen/tree/4e6c567d01a9fa18e6042b22044052bdaf41965e">main-branch source at the audited revision</a> and all four public entry pages were checked. The only revision since the preceding source baseline was the previous QA report publication. Desktop rendering retained the intended black and near-black surfaces, near-white text and neon accents.</p>
+      <p>No new light-on-light text, unexpected white card, clipped content, horizontal page overflow, broken local asset, malformed source file, or site-origin console error was found in the inspected views.</p>
       <p class="notice"><strong>Scope note:</strong> The desktop visual pass is complete. Narrow/mobile visual validation was not completed, so this edition does not claim a full visual all-clear.</p>
     </section>
 
@@ -42,30 +43,30 @@
       <h2 id="checks-heading">Checks completed</h2>
       <ul>
         <li>Read the complete repository tree and all 36 in-scope HTML, CSS, JavaScript and JSON files.</li>
-        <li>Validated 70 literal local dependencies after resolving the deployed <code>/HomeScreen/</code> base path; all resolved to repository files.</li>
-        <li>Checked HTML structure and duplicate identifiers, parsed every JSON file, ran JavaScript syntax checks and checked CSS brace balance.</li>
-        <li>Opened and inspected the Home, Health, Learn and Briefings pages, including embedded content, cards, charts, controls, navigation and full-page lower sections.</li>
-        <li>Opened each linked briefing report, including the newly added Comedy Radar, HomeScreen Site QA and PA Review publication entries.</li>
+        <li>Resolved every literal local dependency found in HTML, CSS and JavaScript against the deployed <code>/HomeScreen/</code> base path; none was missing.</li>
+        <li>Checked HTML shells and duplicate identifiers, parsed every JSON file, ran JavaScript syntax checks and checked CSS brace balance.</li>
+        <li>Opened and visually inspected the Home, Health, Learn and Briefings pages at desktop width, including embedded content, charts, controls, navigation and lower sections.</li>
+        <li>Opened all eight briefing routes and checked their rendered headings, links, assets, widths and dark/neon presentation. The Petrol dashboard was allowed to finish its asynchronous render before assessment.</li>
         <li>Checked browser warnings and errors. The inspected site produced no site-origin console warning or error.</li>
       </ul>
     </section>
 
     <section class="card" aria-labelledby="findings-heading">
       <h2 id="findings-heading">Findings</h2>
-      <h3>Medium — FPL report document structure</h3>
-      <p>The continuing generated <a href="https://barblified.github.io/HomeScreen/briefings/reports/fpl-decision-lab.html">FPL Decision Lab report</a> contains seven source addresses as plain text rather than clickable links and has no section headings below its single page heading. This reduces keyboard and screen-reader usability. It was not changed because the page is publisher-generated; the durable repair belongs in its generating template.</p>
-      <h3>No new confirmed visual defect</h3>
-      <p>All inspected desktop views were coherent with the dark/neon design contract. Briefing routes resolved to the expected reports, and the current light archive cards inside Commonplace retained readable dark text and controls.</p>
+      <h3>Continuing medium issue — FPL report structure</h3>
+      <p>The generated <a href="https://barblified.github.io/HomeScreen/briefings/reports/fpl-decision-lab.html">FPL Decision Lab report</a> still contains seven source addresses as plain text rather than clickable links and has no section headings below its single page heading. This was already recorded in the preceding audit and was not newly discovered today. It remains unchanged because the durable repair belongs in the report’s generating template rather than a one-off generated edition.</p>
+      <h3>No new confirmed desktop defect</h3>
+      <p>All inspected desktop views were coherent with the dark/neon design contract. Charts, cards, tables, buttons and briefing routes were readable and unclipped. Commonplace’s intentionally light archive cards retained readable dark text and controls.</p>
     </section>
 
     <section class="card" aria-labelledby="changes-heading">
       <h2 id="changes-heading">Changes and verification</h2>
       <p><strong>Product fixes:</strong> none. No newly confirmed defect met the criteria for a safe, minimal in-place repair.</p>
-      <p><strong>Publication:</strong> this standalone public-safe QA edition replaces the previous placeholder. Its repository commit is recorded by the hosting repository; live deployment verification follows publication and may lag the commit.</p>
+      <p><strong>Publication:</strong> this standalone public-safe edition replaces the 1 December report. The repository records the exact publication commit; GitHub Pages deployment may briefly lag the committed file.</p>
     </section>
 
     <footer>
-      <p>Public-safe edition. Repository and rendered-page checks reflect the stated generated time; generated briefing contents remain owned by their respective publishers.</p>
+      <p>Public-safe edition. Repository and rendered-page checks reflect the generated time above; generated briefing contents remain owned by their respective publishers.</p>
     </footer>
   </main>
 </body>
