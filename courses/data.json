@@ -1,6 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": null,
-  "processedResponseIds": [],
-  "courses": []
+  "updatedAt": "2026-12-06T20:26:17Z",
+  "processedResponseIds": [
+    "ACYDBNiwnsUpRNULlagpugEVwHxq_Pn-ylLh-Ro-ozM3lxt5H1yN186Szc4ccX7woIVGO9U"
+  ],
+  "courses": [
+    {
+      "title": "RP University | Diet Course",
+      "provider": "RP University",
+      "description": "A video course covering nutrition and dieting topics.",
+      "duration": "",
+      "url": "https://youtube.com/playlist?list=PLlRV2l7j-WsJrCoNASOiUZPmi60aNRCOf&si=5DppjiGiC8N2102b",
+      "status": "Not Started"
+    }
+  ]
 }
