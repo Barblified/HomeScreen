@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Courses Tom is considering and their current study status.">
+  <title>Courses · Guyler's HomeScreen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Swanky+and+Moo+Moo&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/type-system.css?v=20261020-font1">
+  <style>
+    :root { color-scheme: dark; --bg:#050608; --panel:#0c1014; --panel2:#10161c; --ink:#F3F7FB; --muted:#AEBBC6; --line:rgba(205,225,240,.15); --lime:#B8FF00; --cyan:#00D5FF; }
+    * { box-sizing:border-box; }
+    html,body { min-height:100%; margin:0; background:var(--bg); color:var(--ink); font-family:var(--font-ui),Arial,sans-serif; }
+    a { color:inherit; }
+    .site-menu { min-height:62px; display:flex; align-items:center; justify-content:center; gap:8px; padding:9px 14px; background:#090c10; border-bottom:1px solid rgba(0,213,255,.32); box-shadow:0 4px 16px rgba(0,0,0,.72); }
+    .site-menu a { padding:8px 17px; border-radius:999px; color:#F7F9FB; text-decoration:none; font-size:1.2rem; line-height:1; }
+    .site-menu a:hover,.site-menu a:focus-visible { background:#151b21; color:var(--cyan); }
+    .site-menu a:focus-visible,.button:focus-visible { outline:3px solid rgba(184,255,0,.7); outline-offset:3px; }
+    .site-menu a[aria-current="page"] { background:var(--lime); color:#050608; }
+    main { width:min(1120px,calc(100% - 32px)); margin:0 auto; padding:36px 0 56px; }
+    .intro { display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-bottom:24px; }
+    .eyebrow { margin:0 0 8px; color:var(--cyan); font-size:.8rem; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+    h1 { margin:0; font-size:clamp(2.3rem,6vw,4rem); line-height:.98; font-weight:500; }
+    .intro-copy { max-width:620px; margin:12px 0 0; color:var(--muted); font-size:1rem; line-height:1.55; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:46px; padding:11px 18px; border:0; border-radius:10px; background:var(--lime); color:#050608; font-size:1rem; font-weight:800; text-decoration:none; white-space:nowrap; }
+    .button:hover { filter:brightness(1.08); }
+    .sync-note { margin:0 0 28px; padding:14px 16px; border:1px solid var(--line); border-radius:12px; background:var(--panel); color:var(--muted); font-size:.9rem; line-height:1.5; }
+    .sync-note strong { color:var(--ink); }
+    .status-list { display:grid; gap:28px; }
+    .status-group { border-top:1px solid var(--line); padding-top:18px; }
+    .group-heading { display:flex; align-items:baseline; gap:12px; margin:0 0 14px; font-size:1.45rem; }
+    .count { color:var(--muted); font-size:.9rem; font-weight:500; }
+    .course-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:14px; }
+    .course-card { min-width:0; padding:18px; border:1px solid var(--line); border-radius:14px; background:linear-gradient(145deg,var(--panel2),var(--panel)); }
+    .course-top { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; }
+    .course-card h3 { margin:0; font-size:1.18rem; line-height:1.3; overflow-wrap:anywhere; }
+    .provider { margin:6px 0 0; color:var(--cyan); font-size:.9rem; font-weight:700; }
+    .description { margin:14px 0 0; color:#D3DCE3; font-size:.95rem; line-height:1.5; white-space:pre-line; }
+    .course-meta { display:flex; flex-wrap:wrap; gap:8px 14px; margin-top:14px; color:var(--muted); font-size:.88rem; }
+    .course-link { display:inline-block; margin-top:16px; color:var(--lime); font-weight:700; text-decoration-thickness:1px; text-underline-offset:3px; overflow-wrap:anywhere; }
+    .empty { margin:0; padding:16px; border:1px dashed var(--line); border-radius:12px; color:var(--muted); }
+    #page-status { min-height:1.5em; color:var(--muted); font-size:.88rem; }
+    @media (max-width:650px) { .site-menu { min-height:56px; gap:3px; padding:7px 6px; } .site-menu a { padding:8px 11px; font-size:1rem; } .intro { align-items:flex-start; flex-direction:column; } main { width:min(100% - 24px,1120px); padding-top:26px; } .button { width:100%; } }
+  </style>
+</head>
+<body>
+  <nav class="site-menu" aria-label="Site navigation">
+    <a href="/HomeScreen/">Home</a>
+    <a href="/HomeScreen/health/">Health</a>
+    <a href="/HomeScreen/courses/" aria-current="page">Courses</a>
+  </nav>
+  <main>
+    <header class="intro">
+      <div>
+        <p class="eyebrow">Learning, at your pace</p>
+        <h1>Courses</h1>
+        <p class="intro-copy">A simple record of courses you might study, what you are working through, and what you have finished or set aside.</p>
+      </div>
+      <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSd0FR8ETiaoERgYRqnF_s2QrFKKGJaTixsGZxaZ6FJxKq8G1A/viewform" target="_blank" rel="noopener noreferrer">Add or update a course</a>
+    </header>
+    <p class="sync-note"><strong>To add a course:</strong> submit its public page URL and choose a status. To change the status later, submit the same URL again. The page checks for form submissions hourly. Course pages that require sign-in may need the optional title fallback.</p>
+    <p id="page-status" role="status" aria-live="polite">Loading courses…</p>
+    <div class="status-list" id="status-list"></div>
+  </main>
+  <script>
+    (async function () {
+      const statuses = ["Not Started", "Underway", "Completed", "Stopped Studying"];
+      const statusList = document.getElementById("status-list");
+      const pageStatus = document.getElementById("page-status");
+      function safeHttpUrl(value) {
+        try {
+          const url = new URL(value);
+          return url.protocol === "https:" || url.protocol === "http:" ? url.href : null;
+        } catch (_) { return null; }
+      }
+      function cardFor(course) {
+        const card = document.createElement("article");
+        card.className = "course-card";
+        const top = document.createElement("div");
+        top.className = "course-top";
+        const heading = document.createElement("h3");
+        heading.textContent = course.title || "Untitled course";
+        top.appendChild(heading);
+        card.appendChild(top);
+        if (course.provider) {
+          const provider = document.createElement("p");
+          provider.className = "provider";
+          provider.textContent = course.provider;
+          card.appendChild(provider);
+        }
+        if (course.description) {
+          const description = document.createElement("p");
+          description.className = "description";
+          description.textContent = course.description;
+          card.appendChild(description);
+        }
+        const meta = document.createElement("div");
+        meta.className = "course-meta";
+        if (course.duration) {
+          const duration = document.createElement("span");
+          duration.textContent = course.duration;
+          meta.appendChild(duration);
+        }
+        if (meta.childNodes.length) card.appendChild(meta);
+        const href = safeHttpUrl(course.url || "");
+        if (href) {
+          const link = document.createElement("a");
+          link.className = "course-link";
+          link.href = href;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = "Open course details";
+          card.appendChild(link);
+        }
+        return card;
+      }
+      function render(courses) {
+        statusList.replaceChildren();
+        statuses.forEach(function (status) {
+          const matching = courses.filter(function (course) { return course.status === status; });
+          const section = document.createElement("section");
+          section.className = "status-group";
+          const title = document.createElement("h2");
+          title.className = "group-heading";
+          title.textContent = status;
+          const count = document.createElement("span");
+          count.className = "count";
+          count.textContent = String(matching.length);
+          title.appendChild(count);
+          section.appendChild(title);
+          if (!matching.length) {
+            const empty = document.createElement("p");
+            empty.className = "empty";
+            empty.textContent = "No courses here yet.";
+            section.appendChild(empty);
+          } else {
+            const grid = document.createElement("div");
+            grid.className = "course-grid";
+            matching.forEach(function (course) { grid.appendChild(cardFor(course)); });
+            section.appendChild(grid);
+          }
+          statusList.appendChild(section);
+        });
+      }
+      try {
+        const response = await fetch("data.json?v=" + Date.now(), { cache: "no-store" });
+        if (!response.ok) throw new Error("Course list unavailable (HTTP " + response.status + ")");
+        const data = await response.json();
+        const courses = Array.isArray(data.courses) ? data.courses.filter(function (course) {
+          return statuses.includes(course.status);
+        }) : [];
+        render(courses);
+        pageStatus.textContent = courses.length ? courses.length + (courses.length === 1 ? " course" : " courses") : "No courses added yet.";
+      } catch (error) {
+        statusList.replaceChildren();
+        pageStatus.textContent = "The course list could not be loaded. Please try again later.";
+      }
+    })();
+  </script>
+</body>
+</html>
