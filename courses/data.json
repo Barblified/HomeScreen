@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T20:26:17Z",
+  "updatedAt": "2026-12-07T10:15:16Z",
   "processedResponseIds": [
-    "ACYDBNiwnsUpRNULlagpugEVwHxq_Pn-ylLh-Ro-ozM3lxt5H1yN186Szc4ccX7woIVGO9U"
+    "ACYDBNiwnsUpRNULlagpugEVwHxq_Pn-ylLh-Ro-ozM3lxt5H1yN186Szc4ccX7woIVGO9U",
+    "ACYDBNgF66Zwd-KEX-tGxEYDCtGvNLIMbL1SBpzX0GSyOkDzXp_gPksiGlp2wohtw_sZk60"
   ],
   "courses": [
     {
@@ -12,6 +13,14 @@
       "duration": "",
       "url": "https://youtube.com/playlist?list=PLlRV2l7j-WsJrCoNASOiUZPmi60aNRCOf&si=5DppjiGiC8N2102b",
       "status": "Not Started"
+    },
+    {
+      "title": "ArcGIS Pro Quick-Start Tutorials",
+      "provider": "ArcGIS",
+      "description": "Video tutorials introducing ArcGIS Pro, including starting a project, adding and visualizing data, and working with map layers.",
+      "duration": "",
+      "url": "https://youtube.com/playlist?list=PLGZUzt4E4O2IJFxX_Bhp98MJEw5ItRtvb&si=1tfYPebj4P0bfN6j",
+      "status": "Underway"
     }
   ]
 }
