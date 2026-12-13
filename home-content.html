@@ -584,6 +584,25 @@
     }
   </style>
   <link rel="stylesheet" href="assets/type-system.css?v=20261020-font1">
+  <style>
+    /* Personal logging links: keep the primary actions above the dashboard. */
+    .logging-reminders { margin: 0 0 20px; padding: 16px; background: #101318; border: 1px solid rgba(0,213,255,.45); border-radius: 12px; }
+    .logging-reminders h2 { margin: 0 0 10px; font-size: 1.16rem; line-height: 1.3; color: #f7f9fb; font-weight: 800; }
+    .logging-actions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+    a.logging-action { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 76px; padding: 14px 16px; border: 2px solid transparent; border-radius: 8px; text-decoration: none; color: #050608 !important; background: #B8FF00 !important; }
+    a.logging-action--course { background: #00D5FF !important; }
+    .logging-action strong, .logging-action small, .logging-action .logging-arrow { display: block; color: #050608 !important; }
+    .logging-action strong { font-size: 1.12rem; font-weight: 800; line-height: 1.25; }
+    .logging-action small { font-size: .85rem; font-weight: 600; margin-top: 4px; line-height: 1.3; }
+    .logging-arrow { font-size: 1.4rem; flex: 0 0 auto; }
+    a.logging-action:hover, a.logging-action:focus-visible { border-color: #050608; background: #F4FF00 !important; }
+    a.logging-action:focus-visible { outline: 3px solid #F4FF00 !important; outline-offset: 3px; }
+    @media (max-width: 560px) {
+      .logging-actions { grid-template-columns: 1fr; gap: 9px; }
+      .logging-reminders { padding: 12px; }
+      a.logging-action { min-height: 64px; padding: 11px 13px; }
+    }
+  </style>
 </head>
 <body>
   <div class="wave-bg" aria-hidden="true">
@@ -603,6 +622,20 @@
       </div>
           <span class="banner-mascot banner-mascot--home" aria-hidden="true"></span>
     </header>
+
+    <section class="logging-reminders" aria-labelledby="logging-heading">
+      <h2 id="logging-heading">Quick logging · don't forget</h2>
+      <div class="logging-actions">
+        <a class="logging-action" href="https://docs.google.com/forms/d/e/1FAIpQLSc2ueNtIKAbUeFeBTWG5Mzopj5nhDQ9InBgz8zCeOI6dbmuuw/viewform" target="_blank" rel="noopener noreferrer">
+          <span><strong>Health Cut Daily Update</strong><small>Log today's measurements, cardio and Jacked progress</small></span>
+          <span class="logging-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="logging-action logging-action--course" href="https://docs.google.com/forms/d/e/1FAIpQLSd0FR8ETiaoERgYRqnF_s2QrFKKGJaTixsGZxaZ6FJxKq8G1A/viewform" target="_blank" rel="noopener noreferrer">
+          <span><strong>Course Inbox</strong><small>Add a course or update its status</small></span>
+          <span class="logging-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
 
     <section class="dashboard-grid" aria-label="Pinned favourites">
 
