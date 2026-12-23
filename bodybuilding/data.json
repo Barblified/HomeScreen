@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T07:19:05.523Z",
+  "updatedAt": "2026-12-23T08:19:09.239Z",
   "trackingSince": "2026-12-13",
   "days": [
     {
@@ -135,8 +135,8 @@
     },
     {
       "date": "2026-12-23",
-      "visits": 0,
-      "gymMinutes": 0,
+      "visits": 1,
+      "gymMinutes": 40,
       "workouts": 1,
       "items": 2,
       "kcal": 713,
