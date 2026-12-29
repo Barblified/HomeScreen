@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T19:19:09.452Z",
+  "updatedAt": "2026-12-29T00:19:04.866Z",
   "trackingSince": "2026-12-13",
   "days": [
     {
@@ -210,6 +210,19 @@
       "fat": 74.5,
       "fibre": 16.2,
       "estimated": 10
+    },
+    {
+      "date": "2026-12-29",
+      "visits": 0,
+      "gymMinutes": 0,
+      "workouts": 0,
+      "items": 0,
+      "kcal": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "fibre": null,
+      "estimated": 0
     }
   ]
 }
