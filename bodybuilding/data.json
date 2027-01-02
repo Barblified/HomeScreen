@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T09:15:55.633Z",
+  "updatedAt": "2027-01-02T13:19:00.138Z",
   "trackingSince": "2026-12-13",
   "days": [
     {
@@ -268,12 +268,12 @@
       "visits": 1,
       "gymMinutes": 55,
       "workouts": 1,
-      "items": 4,
-      "kcal": 1123,
-      "protein": 52,
-      "carbs": 140,
-      "fat": 37.1,
-      "fibre": 7.8,
+      "items": 5,
+      "kcal": 1518,
+      "protein": 78,
+      "carbs": 185,
+      "fat": 48.7,
+      "fibre": 11.5,
       "estimated": 1
     }
   ]
